@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration Form</title>
+</head>
+<body>
+<center>
+<img src="chitkara_logo.png" width="100" alt="Chitkara University Logo">
+<h2><font color="darkred">CHITKARA UNIVERSITY, PUNJAB</font></h2>
+<h3><font color="navy">STUDENT REGISTRATION PORTAL</font></h3>
+<b><font color="darkgreen">Online Admission and Student Information Form</font></b>
+</center>
+<hr color="darkred">
+<p><font color="navy">Please complete all applicable fields carefully.</font></p>
+<form>
+<fieldset>
+<legend><b><font color="darkred">1. Personal Information</font></b></legend>
+<table width="100%" cellpadding="5">
+<tr>
+<td>Full Name:</td><td><input type="text" name="fullname" required minlength="3" maxlength="30" pattern="[A-Za-z ]+"></td>
+<td>Date of Birth:</td><td><input type="date" name="dob" required max="2026-10-15"></td></tr>
+<tr>
+<td>Email Address:</td><td><input type="email" name="email" required></td>
+<td>Mobile Number:</td><td><input type="tel" name="mobile" pattern="[0-9]{10}" maxlength="10" required></td></tr>
+<tr>
+<td>Password:</td><td><input type="password" name="password" required minlength="8" maxlength="20"></td>
+<td>Gender:</td><td><input type="radio" name="gender" value="Male" required>Male
+<input type="radio" name="gender" value="Female">Female</td></tr>
+<tr>
+<td>Blood Group:</td><td><select name="bloodgroup" required>
+<option value="">Select</option><option>A+</option><option>A-</option>
+<option>B+</option><option>B-</option><option>O+</option>
+<option>O-</option><option>AB+</option><option>AB-</option></select></td>
+<td>Nationality:</td><td><input type="text" name="nationality" value="Indian" required maxlength="30"></td></tr>
+<tr>
+<td>Full Address:</td><td colspan="3"><textarea name="address" rows="2" cols="35" minlength="10" maxlength="150" required></textarea></td></tr>
+<tr>
+<td>City:</td><td><input type="text" name="city" required pattern="[A-Za-z ]+" minlength="2" maxlength="30"></td>
+<td>State:</td><td><input type="text" name="state" required pattern="[A-Za-z ]+" minlength="2" maxlength="30"></td></tr>
+</table>
+</fieldset>
+<fieldset>
+<legend><b><font color="darkred">2. Academic Information</font></b></legend>
+<table width="100%" cellpadding="5">
+<tr>
+<td>Student ID:</td><td><input type="text" name="studentid" required pattern="[A-Za-z0-9]{4,12}" minlength="4" maxlength="12"></td>
+<td>Roll Number:</td><td><input type="text" name="rollno" required pattern="[0-9]{1,10}" maxlength="10"></td></tr>
+<tr>
+<td>Course:</td><td><select name="course" required>
+<option value="">Select Course</option><option>B.Tech CSE</option>
+<option>B.Tech CSE AI</option><option>BCA</option><option>BBA</option>
+<option>MCA</option></select></td>
+<td>Semester:</td><td><select name="semester" required>
+<option value="">Select Semester</option><option>Semester 1</option><option>Semester 2</option>
+<option>Semester 3</option><option>Semester 4</option><option>Semester 5</option>
+<option>Semester 6</option><option>Semester 7</option><option>Semester 8</option></select></td></tr>
+<tr>
+<td>Qualification:</td><td><select name="qualification" required>
+<option value="">Select Qualification</option><option>12th Standard</option>
+<option>Diploma</option><option>Graduation</option></select></td>
+<td>Previous Marks (%):</td><td><input type="number" name="marks" min="0" max="100" step="0.01" required></td></tr>
+<tr>
+<td>Course Mode:</td><td><input type="radio" name="mode" value="Regular" required>Regular
+<input type="radio" name="mode" value="Other">Other</td>
+<td>Duration:</td><td><input type="text" name="duration" value="4 Years" readonly></td></tr>
+<tr>
+<td>Hobbies:</td><td colspan="3">
+<input type="checkbox" name="hobby" value="Coding">Coding
+<input type="checkbox" name="hobby" value="Sports">Sports
+<input type="checkbox" name="hobby" value="Music">Music
+<input type="checkbox" name="hobby" value="Reading">Reading
+<input type="checkbox" name="hobby" value="Art">Art</td></tr>
+</table>
+</fieldset>
+<fieldset>
+<legend><b><font color="darkred">3. Parent / Guardian Information</font></b></legend>
+<table width="100%" cellpadding="5">
+<tr>
+<td>Parent Name:</td><td><input type="text" name="parent" required minlength="3" maxlength="30" pattern="[A-Za-z ]+"></td>
+<td>Relationship:</td><td><select name="relationship" required>
+<option value="">Select</option><option>Father</option><option>Mother</option><option>Guardian</option></select></td></tr>
+<tr><td>Contact Number:</td><td><input type="tel" name="parentmobile" pattern="[0-9]{10}" maxlength="10" required></td>
+<td>Email:</td><td><input type="email" name="parentemail"></td></tr>
+<tr><td>Emergency Contact:</td><td><input type="tel" name="emergency" pattern="[0-9]{10}" maxlength="10"></td>
+<td>Occupation:</td><td><input type="text" name="occupation" maxlength="40"></td></tr>
+<tr><td colspan="4"><input type="checkbox" name="declaration" required>
+I confirm that the information provided is correct.</td></tr>
+</table>
+</fieldset>
+<center>
+<p><input type="submit" value="Submit Registration">
+<input type="reset" value="Clear Form"></p>
+</center>
+</form>
+</body>
+</html>

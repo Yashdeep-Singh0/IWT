@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>The Frontline - News Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 15px;
+            background-color: #F4F0E8;
+            color: #202020;
+            font-family: Arial, sans-serif;
+        }
+        header {
+            background-color: #171717;
+            color: white;
+            padding: 20px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        header h1 {
+            font-size: 32px;
+            margin: 5px;
+            letter-spacing: 2px;
+        }
+        header h1 span {
+            color: #FF7043;
+        }
+        header p {
+            color: #C7C7C7;
+            margin: 5px;
+            font-size: 13px;
+        }
+        .header-right {
+            text-align: right;
+            font-size: 13px;
+        }
+        nav {
+            background-color: #292929;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 35px;
+            padding: 13px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        .ticker {
+            background-color: #FF7043;
+            color: white;
+            padding: 12px;
+            font-weight: bold;
+            font-size: 13px;
+            margin-bottom: 18px;
+        }
+        .page-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid #202020;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+        }
+        .page-heading h2 {
+            margin: 0;
+            font-size: 22px;
+        }
+        .page-heading span {
+            color: #E45B35;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .featured {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            background-color: white;
+            padding: 15px;
+            border: 1px solid #D7D0C4;
+            margin-bottom: 20px;
+        }
+        .featured img {
+            width: 43%;
+            height: 230px;
+            object-fit: cover;
+        }
+        .featured-content {
+            flex: 1;
+            min-width: 220px;
+        }
+        .label {
+            color: #E45B35;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .featured-content h2 {
+            font-size: 25px;
+            line-height: 1.25;
+            margin: 10px 0;
+        }
+        .featured-content p {
+            color: #656565;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .author {
+            color: #E45B35;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .latest {
+            margin-bottom: 18px;
+        }
+        .section-heading {
+            border-bottom: 3px solid #202020;
+            padding-bottom: 8px;
+            margin-bottom: 14px;
+            font-size: 21px;
+        }
+        .news-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .news-card {
+            background-color: white;
+            border: 1px solid #D7D0C4;
+            padding: 10px;
+            flex: 1 1 22%;
+            min-width: 190px;
+        }
+        .news-card img {
+            width: 100%;
+            height: 125px;
+            object-fit: cover;
+            display: block;
+        }
+        .news-card span {
+            display: block;
+            color: #E45B35;
+            font-size: 11px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        .news-card h3 {
+            font-size: 15px;
+            line-height: 1.35;
+            margin: 7px 0;
+        }
+        .news-card p {
+            color: #666666;
+            font-size: 12px;
+            line-height: 1.5;
+            margin-bottom: 8px;
+        }
+        footer {
+            background-color: #171717;
+            color: white;
+            text-align: center;
+            padding: 2px;
+            margin-top: 15px;
+        }
+        footer p {
+            color: #BDBDBD;
+            font-size: 12px;
+            margin: 5px;
+        }
+        @media screen and (max-width: 900px) {
+            header h1 {
+                font-size: 27px;
+            }
+            .featured img {
+                width: 38%;
+            }
+        }
+        @media screen and (max-width: 600px) {
+            body {
+                padding: 8px;
+            }
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            header h1 {
+                font-size: 25px;
+            }
+            .header-right {
+                text-align: center;
+            }
+            nav {
+                flex-direction: column;
+                align-items: center;
+                gap: 13px;
+            }
+            .page-heading h2 {
+                font-size: 17px;
+            }
+            .featured {
+                flex-direction: column;
+            }
+            .featured img {
+                width: 100%;
+                height: 190px;
+            }
+            .featured-content h2 {
+                font-size: 21px;
+            }
+            .news-container {
+                flex-direction: column;
+            }
+            .news-card {
+                width: 100%;
+            }
+            .news-card img {
+                height: 180px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <h1>THE <span>FRONTLINE</span></h1>
+            <p>Independent Journalism. Fresh Perspectives.</p>
+        </div>
+        <div class="header-right">
+            <strong>THE WORLD, UNCOVERED</strong>
+            <p>News | Ideas | Discovery</p>
+        </div>
+    </header>
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#featured">TOP STORY</a>
+        <a href="#latest">LATEST NEWS</a>
+        <a href="#technology">TECHNOLOGY</a>
+        <a href="#sports">SPORTS</a>
+    </nav>
+    <div class="ticker">
+        BREAKING NEWS | Discover the stories shaping our world today.
+    </div>
+    <div id="home">
+        <div class="page-heading">
+            <h2>THE DAILY EDITION</h2>
+            <span>NEWS & CURRENT AFFAIRS</span>
+        </div>
+        <div class="featured" id="featured">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80" alt="Earth and global technology">
+            <div class="featured-content">
+                <span class="label">COVER STORY</span>
+                <h2>The Digital Revolution Is Reshaping Our Future</h2>
+                <p>From artificial intelligence to smart cities, technology is changing how people live, work and communicate. A new digital era is creating opportunities across the world.</p>
+                <p class="author">By The Frontline Editorial Team | 6 min read</p>
+            </div>
+        </div>
+        <div class="latest" id="latest">
+            <h2 class="section-heading">LATEST STORIES</h2>
+            <div class="news-container">
+                <div class="news-card" id="technology">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80" alt="Computer technology">
+                    <span>TECHNOLOGY</span>
+                    <h3>Inside the World of Artificial Intelligence</h3>
+                    <p>Discover how intelligent computer systems are influencing industries and everyday life.</p>
+                </div>
+
+                <div class="news-card">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=600&q=80" alt="Green forest">
+                    <span>ENVIRONMENT</span>
+                    <h3>Building a Greener Tomorrow</h3>
+                    <p>Sustainable habits and environmental awareness can help protect our planet.</p>
+                </div>
+
+                <div class="news-card">
+                    <img src="https://etimg.etb2bimg.com/photo/75729614.cms?mod=170281" alt="University students">
+                    <span>EDUCATION</span>
+                    <h3>Learning Beyond the Classroom</h3>
+                    <p>Practical knowledge and creativity are becoming important parts of education.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <strong>THE FRONTLINE</strong>
+        <p>Independent Journalism. Fresh Perspectives.</p>
+    </footer>
+</body>
+</html>

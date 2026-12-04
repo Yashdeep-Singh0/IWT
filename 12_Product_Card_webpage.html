@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TechZone - Products and Services</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 10px;
+            font-family: Arial, sans-serif;
+            background-color: #F7EFE3;
+            color: #35243F;
+        }
+        header {
+            background-color: #35243F;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        header h1 {
+            margin: 5px;
+            font-size: 30px;
+        }
+        header p {
+            margin: 5px;
+            color: #E9D8C8;
+        }
+        nav {
+            background-color: #B85C45;
+            text-align: center;
+            padding: 12px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: bold;
+        }
+        .welcome {
+            background-color: #E9D8C8;
+            border: 1px solid #D5B9A6;
+            border-radius: 8px;
+            text-align: center;
+            padding: 15px;
+            margin: 12px 5px;
+        }
+        .welcome h2 {
+            color: #35243F;
+            margin: 5px;
+        }
+        .welcome p {
+            margin: 7px;
+            color: #65546A;
+        }
+        .products {
+            background-color: #FFFCF7;
+            padding: 12px;
+            margin: 12px 5px;
+            border: 1px solid #E3D3C5;
+            border-radius: 8px;
+        }
+        .section-title {
+            text-align: center;
+            color: #35243F;
+            margin: 8px 0 15px;
+        }
+        .card {
+            display: inline-block;
+            width: 30%;
+            height: 255px;
+            background-color: #F7EFE3;
+            border: 2px solid #D8BDAA;
+            border-radius: 10px;
+            padding: 12px;
+            margin: 1%;
+            text-align: center;
+            vertical-align: top;
+        }
+        .product-image {
+            background-color: #E9D8C8;
+            border: 1px solid #D5B9A6;
+            border-radius: 8px;
+            padding: 10px;
+            height: 75px;
+            font-size: 38px;
+        }
+        .card h3 {
+            color: #7C3F50;
+            margin: 10px 0;
+        }
+        .card p {
+            color: #65546A;
+            font-size: 13px;
+            margin: 8px 0;
+        }
+        .price {
+            color: #557568;
+            font-size: 18px;
+            font-weight: bold;
+            margin: 10px;
+        }
+        .button {
+            background-color: #B85C45;
+            color: white;
+            border: none;
+            padding: 8px 18px;
+            border-radius: 5px;
+        }
+        .services {
+            background-color: #E9D8C8;
+            border: 1px solid #D5B9A6;
+            border-radius: 8px;
+            padding: 12px;
+            margin: 12px 5px;
+            text-align: center;
+        }
+        .service-card {
+            display: inline-block;
+            width: 30%;
+            height: 145px;
+            background-color: #FFFCF7;
+            border: 1px solid #D8BDAA;
+            border-radius: 8px;
+            padding: 12px;
+            margin: 1%;
+            vertical-align: top;
+        }
+        .service-card h3 {
+            color: #7C3F50;
+            margin: 8px 0;
+        }        .service-card p {
+            color: #65546A;
+            font-size: 13px;
+        }
+        footer {
+            background-color: #35243F;
+            color: white;
+            text-align: center;
+            padding: 6px;
+            margin-top: 10px;
+        }
+        footer h3 {
+            margin: 5px;
+        }
+        footer p {
+            color: #E9D8C8;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>TECHZONE</h1>
+        <p>Your One-Stop Destination for Technology</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#services">Services</a>
+    </nav>
+    <div class="welcome" id="home">
+        <h2>Welcome to TechZone</h2>
+        <p>Explore the latest technology products and digital services at affordable prices.</p>
+        <p>Quality Products | Best Prices | Reliable Support</p>
+    </div>
+    <div class="products" id="products">
+        <h2 class="section-title">Our Popular Products</h2>
+        <div class="card">
+            <div class="product-image">💻</div>
+            <h3>Laptop</h3>
+            <p>Powerful performance and excellent display for work and gaming.</p>
+            <div class="price">₹85,999</div>
+            <button class="button">View Product</button>
+        </div>
+        <div class="card">
+            <div class="product-image">🎧</div>
+            <h3>Wireless Headphones</h3>
+            <p>Enjoy clear sound and comfortable wireless listening.</p>
+            <div class="price">₹1,999</div>
+            <button class="button">View Product</button>
+        </div>
+        <div class="card">
+            <div class="product-image">⌚</div>
+            <h3>Smart Watch</h3>
+            <p>Stay connected with smart features and useful functions.</p>
+            <div class="price">₹2,999</div>
+            <button class="button">View Product</button>
+        </div>
+    </div>
+    <div class="services" id="services">
+        <h2 class="section-title">Our Services</h2>
+        <div class="service-card">
+            <h3>🛠️ Computer Repair</h3>
+            <p>Computer and laptop repair with regular maintenance.</p>
+        </div>
+        <div class="service-card">
+            <h3>💿 Software Installation</h3>
+            <p>Installation and setup of useful computer software.</p>
+        </div>
+        <div class="service-card">
+            <h3>📞 Technical Support</h3>
+            <p>Assistance with computer problems and technical issues.</p>
+        </div>
+    </div>
+    <footer>
+        <h3>TECHZONE</h3>
+        <p>Email: support@techzone.com | Contact: 98765XXXXX</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 12px;
+            font-family: Arial, sans-serif;
+            background-color: #F4F1E8;
+            color: #26352D;
+        }
+        header {
+            background-color: #203C32;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            border-radius: 10px 10px 0 0;
+        }
+        header h1 {
+            margin: 5px;
+            font-size: 30px;
+        }
+        header p {
+            color: #E8CFA5;
+            margin: 6px;
+        }
+        nav {
+            background-color: #D97742;
+            padding: 13px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 35px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .welcome {
+            background-color: #E7E8D8;
+            text-align: center;
+            padding: 20px;
+            margin: 14px 0;
+            border-radius: 10px;
+            border-left: 5px solid #D97742;
+        }
+        .welcome h2 {
+            color: #203C32;
+            margin: 5px;
+        }
+        .welcome p {
+            color: #58675C;
+            margin: 7px;
+        }
+        .menu {
+            background-color: white;
+            padding: 18px;
+            border: 1px solid #D9D9CA;
+            border-radius: 10px;
+        }
+        .heading {
+            text-align: center;
+            color: #203C32;
+            margin: 5px 0 18px;
+        }
+        .food-container {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+        .food-card {
+            background-color: #FAF7EF;
+            border: 1px solid #D9CDB9;
+            border-radius: 10px;
+            padding: 14px;
+            width: 30%;
+            min-width: 180px;
+            text-align: center;
+            flex-grow: 1;
+        }
+        .food-image {
+            background-color: #E7E8D8;
+            border-radius: 8px;
+            padding: 12px;
+            font-size: 42px;
+            height: 75px;
+        }
+        .food-card h3 {
+            color: #B9572D;
+            margin: 10px 0;
+        }
+        .food-card p {
+            font-size: 13px;
+            color: #687267;
+            margin: 8px;
+        }
+        .price {
+            color: #28734E;
+            font-size: 18px;
+            font-weight: bold;
+            margin: 10px;
+        }
+        .button {
+            background-color: #D97742;
+            color: white;
+            border: none;
+            padding: 8px 18px;
+            border-radius: 5px;
+        }
+        @media screen and (max-width: 650px) {
+
+            nav {
+                gap: 15px;
+            }
+
+            .food-card {
+                width: 100%;
+            }
+
+            .food-container {
+                flex-direction: column;
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🍔 URBAN BITES</h1>
+        <p>Street Food | Fresh Taste | Good Times</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Our Menu</a>
+        <a href="#home">About</a>
+        <a href="#menu">Food Items</a>
+    </nav>
+    <div class="welcome" id="home">
+        <h2>Good Food, Great Mood!</h2>
+        <p>
+            Welcome to Urban Bites, where delicious street food meets fresh ingredients and amazing flavours.
+        </p>
+        <p>Eat Fresh | Stay Happy | Enjoy Every Bite!</p>
+    </div>
+    <div class="menu" id="menu">
+        <h2 class="heading">🍽️ Explore Our Menu</h2>
+        <div class="food-container">
+            <div class="food-card">
+                <div class="food-image">🍕</div>
+                <h3>Farmhouse Pizza</h3>
+                <p>Cheesy pizza loaded with fresh vegetables.</p>
+                <div class="price">₹249</div>
+                <button class="button">Order Now</button>
+            </div>
+            <div class="food-card">
+                <div class="food-image">🍔</div>
+                <h3>Classic Burger</h3>
+                <p>Fresh burger with a delicious special sauce.</p>
+                <div class="price">₹149</div>
+                <button class="button">Order Now</button>
+            </div>
+            <div class="food-card">
+                <div class="food-image">🍝</div>
+                <h3>White Sauce Pasta</h3>
+                <p>Creamy pasta with herbs and melted cheese.</p>
+                <div class="price">₹199</div>
+                <button class="button">Order Now</button>
+            </div>
+            <div class="food-card">
+                <div class="food-image">🥪</div>
+                <h3>Grilled Sandwich</h3>
+                <p>Toasted sandwich with fresh vegetables.</p>
+                <div class="price">₹99</div>
+                <button class="button">Order Now</button>
+            </div>
+            <div class="food-card">
+                <div class="food-image">🍟</div>
+                <h3>Masala Fries</h3>
+                <p>Crispy golden fries with special seasoning.</p>
+                <div class="price">₹89</div>
+                <button class="button">Order Now</button>
+            </div>
+            <div class="food-card">
+                <div class="food-image">🥤</div>
+                <h3>Cold Coffee</h3>
+                <p>Chilled coffee with a smooth creamy taste.</p>
+                <div class="price">₹119</div>
+                <button class="button">Order Now</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
