@@ -1,0 +1,17 @@
+Aim: To create a college/student portal webpage with a well-organized navigation menu, structured content sections, buttons, forms and feedback messages by applying basic UI/UX principles.
+
+Objectives:
+1. To understand the basic concepts of UI and UX.
+2. To create an organized navigation menu.
+3. To structure webpage content into different sections.
+4. To design buttons, forms and feedback messages.
+5. To improve the usability and consistency of the interface.
+Theory:
+
+UI (User Interface) refers to the visual elements of a website, such as buttons, menus, colors, forms and layouts. UX (User Experience) refers to the overall experience of users while interacting with a website.
+
+A good user interface should be simple, consistent and easy to understand. Navigation menus help users move between different sections of a website. Buttons provide actions, while forms allow users to enter information.
+
+Feedback messages inform users whether an action has been completed successfully or if an error has occurred.
+
+Basic UI/UX principles include simplicity, consistency, proper spacing, readability and easy navigation. These principles help create a user-friendly college portal.
