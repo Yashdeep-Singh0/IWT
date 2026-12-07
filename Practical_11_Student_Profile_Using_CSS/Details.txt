@@ -1,0 +1,19 @@
+Aim: To create a student profile webpage demonstrating element, class, ID, attribute and combined selectors along with specificity and inheritance.
+
+Objectives:
+1. To understand different types of CSS selectors.
+2. To apply element, class and ID selectors.
+3. To use attribute and combined selectors.
+4. To understand CSS specificity.
+5. To implement CSS inheritance in webpage styling.
+Theory:
+
+CSS selectors are patterns used to select HTML elements and apply styling to them. Different selectors provide different ways of targeting webpage elements.
+
+An element selector targets HTML tags, while a class selector targets elements having a particular class using a dot (.). An ID selector targets a specific element using a hash (#). Attribute selectors target elements based on their attributes.
+
+Combined selectors are used to select elements based on their relationship or combination of conditions.
+
+CSS specificity determines which style rule is applied when multiple rules target the same element. Generally, ID selectors have higher specificity than class selectors, and class selectors have higher specificity than element selectors.
+
+Inheritance allows certain CSS properties, such as font-family and color, to pass from parent elements to their child elements.
