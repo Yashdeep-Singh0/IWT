@@ -1,0 +1,16 @@
+Aim: To create a college event webpage incorporating images, audio and video using appropriate HTML5 elements and attributes.
+
+Objectives:
+1. To insert images into a webpage.
+2. To embed audio files using HTML5.
+3. To embed video files using HTML5.
+4. To understand multimedia attributes such as controls, autoplay and loop.
+Theory:
+
+HTML5 supports multimedia elements that allow images, audio and videos to be added directly to webpages without requiring external plugins.
+
+The <img> tag is used to display images on a webpage. Its important attributes include src, which specifies the image location, and alt, which provides alternative text.
+
+The <audio> element is used to embed audio files, while the <video> element is used to display video content. Both elements support attributes such as controls, autoplay, loop and muted.
+
+The <source> element specifies the media file and its format. These multimedia elements make webpages more interactive and informative.
