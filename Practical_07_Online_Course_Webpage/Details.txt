@@ -1,0 +1,17 @@
+Aim: To prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings and basic SEO practices.
+
+Objectives:
+1. To understand the importance of meta tags.
+2. To add a suitable title and favicon to a webpage.
+3. To organize content using semantic HTML elements.
+4. To understand basic Search Engine Optimization (SEO).
+5. To improve webpage visibility and accessibility.
+Theory:
+
+A webpage contains different HTML elements that help browsers and search engines understand its content. Meta tags provide additional information about a webpage and are placed inside the <head> section.
+
+The <title> tag defines the title displayed in the browser tab. The <meta> description provides a short summary of the webpage, while the viewport meta tag helps control the layout on different devices.
+
+A favicon is a small icon displayed in the browser tab. Semantic HTML elements help organize webpage content.
+
+Search Engine Optimization (SEO) refers to techniques used to improve a webpage's visibility in search engine results. Proper titles, meaningful headings, relevant content and descriptive meta tags are important basic SEO practices.
