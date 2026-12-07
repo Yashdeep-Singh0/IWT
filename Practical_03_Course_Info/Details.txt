@@ -1,16 +1,14 @@
-Aim: To create a department webpage using semantic HTML5 elements such as header, nav, section, article, aside and footer.
+Aim: To develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks and navigation links.
 
 Objectives:
-1. To understand the concept of semantic HTML.
-2. To use semantic elements for organizing webpage content.
-3. To create a structured department webpage.
-4. To improve webpage readability and accessibility.
+1. To create ordered and unordered lists in HTML.
+2. To understand and implement nested lists.
+3. To display course information using tables.
+4. To create hyperlinks and navigation links.
 Theory:
 
-Semantic HTML refers to the use of HTML elements that clearly describe the meaning and purpose of their content. These elements help browsers, search engines and developers understand the structure of a webpage.
+HTML provides different elements to organize and display information in a structured manner. Lists are used to present related items. The <ol> tag creates an ordered list, while <ul> creates an unordered list. The <li> tag defines individual list items.
 
-HTML5 provides several semantic elements. The <header> element defines the introductory section, while <nav> contains navigation links. The <section> element groups related content, and <article> represents independent content.
+Nested lists are created by placing one list inside another list item. Tables are used to display information in rows and columns using <table>, <tr>, <th> and <td> tags.
 
-The <aside> element is used for additional information, while <footer> defines the bottom section of a webpage.
-
-Using semantic elements makes webpages more organized, readable, accessible and search-engine friendly.
+Hyperlinks are created using the <a> tag and allow users to navigate between different webpages or sections of the same webpage. These elements help present course details in a clear and organized format.
