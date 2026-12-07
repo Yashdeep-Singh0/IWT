@@ -1,0 +1,17 @@
+Aim: To enhance a student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email and other appropriate attributes.
+
+Objectives:
+1. To understand the importance of form validation.
+2. To implement required fields in HTML forms.
+3. To apply pattern and length restrictions.
+4. To validate email and numerical input fields.
+5. To improve the accuracy of user-submitted information.
+Theory:
+
+Form validation is the process of checking user input before submitting a form. HTML5 provides built-in validation attributes that help ensure users enter information in the correct format.
+
+The required attribute makes a field compulsory. The min and max attributes specify the minimum and maximum allowed numerical values. The minlength and maxlength attributes define the minimum and maximum length of text input.
+
+The pattern attribute uses regular expressions to define a specific input format. The type="email" attribute checks whether the entered value follows a valid email format.
+
+HTML5 validation reduces incorrect input and improves the reliability of web forms without requiring JavaScript.
