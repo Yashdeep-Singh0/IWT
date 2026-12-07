@@ -1,0 +1,19 @@
+Aim: To create a responsive news portal webpage that works across mobile phones, tablets and desktops using viewport units, relative units, breakpoints and media queries.
+
+Objectives:
+1. To understand the concept of responsive web design.
+2. To use viewport and relative CSS units.
+3. To understand breakpoints and media queries.
+4. To design layouts for different screen sizes.
+5. To improve webpage usability across multiple devices.
+Theory:
+
+Responsive Web Design is an approach used to create webpages that automatically adjust their layout and appearance according to different screen sizes and devices.
+
+CSS provides different units for creating responsive layouts. Relative units such as %, em and rem allow dimensions to adjust according to their reference sizes. Viewport units such as vw and vh represent percentages of the browser's viewport width and height.
+
+Media queries are used to apply different CSS rules depending on screen characteristics such as width and height.
+
+Breakpoints are specific screen-width values at which the webpage layout changes to provide a better viewing experience.
+
+Responsive design ensures that a webpage remains readable, properly arranged and usable on mobile phones, tablets and desktop computers.
