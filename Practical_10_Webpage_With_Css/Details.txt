@@ -1,0 +1,19 @@
+Aim: To create a webpage and style it using inline, internal and external CSS, demonstrating selectors, colors, units, typography and basic text styling.
+
+Objectives:
+1. To understand the concept and importance of CSS.
+2. To implement inline, internal and external CSS.
+3. To use different CSS selectors.
+4. To apply colors, units and typography.
+5. To improve the appearance and layout of a webpage.
+Theory:
+
+CSS (Cascading Style Sheets) is a stylesheet language used to control the appearance and layout of HTML webpages. It helps separate webpage content from its presentation.
+
+CSS can be applied in three ways:
+1. Inline CSS: Written directly inside an HTML element using the style attribute.
+2. Internal CSS: Written inside the <style> tag within the HTML document's <head> section.
+3. External CSS: Written in a separate .css file and connected using the <link> tag.
+CSS selectors are used to target HTML elements for styling. Common selectors include element, class, ID and universal selectors.
+
+CSS properties such as color, background-color, font-size, font-family, margin and padding help customize webpage appearance. Units such as px, %, em and rem are used to define sizes and spacing.
