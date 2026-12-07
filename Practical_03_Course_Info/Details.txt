@@ -1,0 +1,16 @@
+Aim: To create a department webpage using semantic HTML5 elements such as header, nav, section, article, aside and footer.
+
+Objectives:
+1. To understand the concept of semantic HTML.
+2. To use semantic elements for organizing webpage content.
+3. To create a structured department webpage.
+4. To improve webpage readability and accessibility.
+Theory:
+
+Semantic HTML refers to the use of HTML elements that clearly describe the meaning and purpose of their content. These elements help browsers, search engines and developers understand the structure of a webpage.
+
+HTML5 provides several semantic elements. The <header> element defines the introductory section, while <nav> contains navigation links. The <section> element groups related content, and <article> represents independent content.
+
+The <aside> element is used for additional information, while <footer> defines the bottom section of a webpage.
+
+Using semantic elements makes webpages more organized, readable, accessible and search-engine friendly.
