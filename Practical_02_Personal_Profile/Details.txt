@@ -1,0 +1,14 @@
+Aim: To create a basic personal profile webpage using HTML5 elements such as headings, paragraphs, text formatting, comments and hyperlinks.
+
+Objectives:
+1. To understand the basic structure of an HTML5 document.
+2. To use heading and paragraph tags.
+3. To apply different text formatting elements.
+4. To add comments and hyperlinks to a webpage.
+Theory:
+
+HTML5 (HyperText Markup Language 5) is the standard markup language used to create webpages. It provides a structured way to organize content using different HTML elements.
+
+An HTML document generally contains <!DOCTYPE html>, <html>, <head> and <body> elements. The heading tags (<h1> to <h6>) are used to define headings, while the <p> tag is used to create paragraphs.
+
+Text formatting tags such as <b>, <strong>, <i> and <u> are used to format text. Comments are written using <!-- --> and are not displayed in the browser. The <a> tag is used to create hyperlinks that connect one webpage to another.
